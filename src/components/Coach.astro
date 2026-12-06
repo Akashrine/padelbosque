@@ -1,0 +1,89 @@
+---
+/** Fiche du professeur du club : portrait, classement et bouton d'appel pour réserver un cours. */
+import { Image } from 'astro:assets';
+import { coach } from '../config';
+import portrait from '../assets/coach/flo-sanchez.jpg';
+
+const prenom = coach.nom.split(' ')[0];
+---
+
+<div class="coach">
+  <Image
+    class="coach-portrait"
+    src={portrait}
+    alt={`${coach.nom}, ${coach.role} du club`}
+    width={380}
+    height={380}
+    widths={[190, 380]}
+    sizes="9.5rem"
+    format="webp"
+    loading="eager"
+  />
+  <div class="coach-texte">
+    <p class="coach-nom">{coach.nom}</p>
+    <p class="coach-role">Votre {coach.role}, classé {coach.classement}.</p>
+    <p class="cta cta-appel">
+      <a href={`tel:${coach.telephone.international}`}>Appeler {prenom}</a>
+    </p>
+    <p class="cta-conditions">Les cours se réservent auprès de {prenom}, au {coach.telephone.affichage}.</p>
+  </div>
+</div>
+
+<style>
+  .coach {
+    display: grid;
+    gap: 1.5rem;
+    margin-block: 2rem 2.5rem;
+    padding: 1.5rem;
+    border: 1px solid var(--filet);
+    border-radius: var(--rayon-carte);
+  }
+
+  .coach-portrait {
+    width: 9.5rem;
+    height: 9.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .coach-nom {
+    margin: 0;
+    font-family: var(--f-display);
+    font-weight: 800;
+    font-size: clamp(2rem, 8vw, 2.75rem);
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .coach-role {
+    margin: 0.5rem 0 1.25rem;
+    color: var(--mousse);
+  }
+
+  .cta-appel {
+    max-width: 22rem;
+  }
+
+  .cta-appel a {
+    width: 100%;
+    background: var(--orange);
+    color: var(--foret);
+  }
+
+  .cta-appel a:hover {
+    background: var(--orange-vif);
+  }
+
+  .cta-appel a:active {
+    background: var(--orange-presse);
+  }
+
+  @media (min-width: 40rem) {
+    .coach {
+      grid-template-columns: auto 1fr;
+      align-items: center;
+      column-gap: 2rem;
+      padding: 2rem;
+    }
+  }
+</style>

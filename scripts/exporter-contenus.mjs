@@ -6,6 +6,7 @@ import { parseHTML } from 'linkedom';
 const dossier = process.argv[2] ?? '.build-contenus';
 const pages = [
   'index',
+  'cours-padel',
   'padel-entreprise-team-building',
   'stages-padel-enfants',
   'tournois-ligues-padel',

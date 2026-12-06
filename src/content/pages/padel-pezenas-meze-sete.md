@@ -60,4 +60,4 @@ Pour une question, écrivez-nous sur WhatsApp ou appelez le {{telephone}}.
 
 ## Les autres activités du club
 
-Au-delà des parties entre amis, le club propose des [stages de padel pour enfants](/stages-padel-enfants), des [tournois et des ligues](/tournois-ligues-padel) et une [offre pour les entreprises](/padel-entreprise-team-building).
+Au-delà des parties entre amis, le club propose des [cours avec {{coach}}](/cours-padel), son {{coachRole}}, des [stages de padel pour enfants](/stages-padel-enfants), des [tournois et des ligues](/tournois-ligues-padel) et une [offre pour les entreprises](/padel-entreprise-team-building).

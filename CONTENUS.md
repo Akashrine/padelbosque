@@ -32,6 +32,7 @@ Base départementale de Bessilles, Entrée nord, 34530 Montagnac, 06 14 97 97 49
 Instagram : [À compléter : Quel est l'identifiant Instagram exact du club ?]
 
 - Accueil
+- Cours de padel
 - Padel entreprise et team building
 - Stages de padel enfants
 - Tournois et ligues de padel
@@ -125,6 +126,14 @@ Réservation dans l'application Pad'elbosque, sur iPhone et Android.
 
 **H2 :** Activités
 
+**H3 :** Cours de padel
+
+Le club a son professeur de padel : Flo Sanchez, classé 561e joueur français. Débutant ou joueur confirmé, vous progressez avec lui, sur les terrains du club.
+
+Pour prendre un cours, appelez Flo Sanchez au 06 25 98 34 93. Réserver un cours de padel.
+
+Formules et prix : [À compléter : Quelles formules de cours avec Flo (individuel, collectif, durée, adultes, enfants) et à quels prix ?]
+
 **H3 :** Stages enfants
 
 Des stages de padel pendant les vacances scolaires. Voir les stages enfants.
@@ -190,7 +199,7 @@ Réponse : Un créneau dure 90 minutes.
 Réponse : Non. Vous pouvez louer une raquette sur place. Le club vend aussi des balles, et sa boutique propose du matériel et du textile.
 
 **Question :** Je n'ai jamais joué au padel. Puis-je venir ?
-Réponse : Oui. Le padel se joue à quatre, sur un terrain plus petit qu'un court de tennis, et les bases s'apprennent vite. Cours : [À compléter : Proposerez-vous des cours avec un coach ? Si oui, qui, quelles formules et quels prix ?]
+Réponse : Oui. Le padel se joue à quatre, sur un terrain plus petit qu'un court de tennis, et les bases s'apprennent vite. Pour apprendre plus vite, prenez un cours avec Flo Sanchez, le professeur de padel du club. Vous le joignez au 06 25 98 34 93. Réserver un cours de padel.
 
 **Question :** Peut-on jouer le soir ?
 Réponse : Oui, les 4 terrains sont éclairés. Le club ferme à 21h en hiver et à 22h30 en été.
@@ -203,6 +212,103 @@ Réponse : La réservation se fait dans l'application Pad'elbosque, disponible s
 
 **Question :** Quand ouvre le club ?
 Réponse : Le club ouvre le 23 novembre 2026. Inauguration : [À compléter : Quelle est la date de l'inauguration, maintenant que l'ouverture est le 23 novembre ?]
+
+## /cours-padel
+
+**Title :** Cours de padel à Montagnac, près de Mèze, Pad'el Bosque
+
+**Meta description :** Cours de padel à Montagnac, près de Mèze et Pézenas, avec Flo Sanchez, classé 561e joueur français. Réservation par téléphone au 06 25 98 34 93.
+
+Fil d'Ariane : Accueil > Cours de padel à Montagnac, près de Mèze et Pézenas
+
+**H1 :** Cours de padel à Montagnac, près de Mèze et Pézenas
+
+Flo Sanchez
+
+Votre professeur de padel, classé 561e joueur français.
+
+**Bouton :** Appeler Flo
+
+Les cours se réservent auprès de Flo, au 06 25 98 34 93.
+
+Pad'el Bosque a son professeur de padel : Flo Sanchez, classé 561e joueur français. Il donne ses cours sur les terrains du club, au cœur de la base départementale de Bessilles.
+
+**H2 :** Comment réserver un cours ?
+
+Appelez Flo Sanchez au 06 25 98 34 93. Vous fixez avec lui le jour et l'heure du cours.
+
+Formules et prix : [À compléter : Quelles formules de cours avec Flo (individuel, collectif, durée, adultes, enfants) et à quels prix ?]
+
+**H2 :** Pourquoi prendre un cours de padel ?
+
+Le padel se joue à quatre, en double, sur un terrain plus petit qu'un court de tennis. La raquette est courte, pleine, sans cordage. Les bases s'apprennent vite, et c'est ce qui fait le succès de ce sport.
+
+Mais le padel a ses propres réflexes. La balle rebondit sur les vitres qui entourent le terrain et revient en jeu. Il faut apprendre à la laisser passer, à se placer à deux, à monter au filet au bon moment. Avec un professeur, vous prenez les bons gestes dès le départ.
+
+Vous n'avez jamais joué ? Le club accueille les débutants. Vous jouez déjà ? Un cours sert à corriger un coup, à travailler un point précis ou à préparer un tournoi.
+
+**H2 :** Où ont lieu les cours ?
+
+Sur les 4 terrains extérieurs, panoramiques et éclairés du club, à l'entrée nord de la base départementale, à Montagnac. Les terrains sont éclairés : vous pouvez jouer le soir.
+
+Le parking est gratuit, avec 2 000 places. Vous venez de Mèze, Pézenas ou Sète ? Consultez la page accès.
+
+**H2 :** Que faut-il apporter ?
+
+Une tenue de sport et des chaussures de sport. Pour la raquette, le club propose la location sur place, et il vend des balles.
+
+Les terrains sont en extérieur : pensez à une casquette quand il fait beau et à une couche chaude en hiver. Prenez aussi une gourde.
+
+Le club dispose de vestiaires et de douches. Après le cours, le bar, la restauration et l'espace détente sont sur place.
+
+**H2 :** Et entre deux cours ?
+
+Réservez un terrain pour mettre en pratique. Un créneau de 90 minutes coûte 8 € par joueur, ou 7 € avec la carte de 10 parties. La réservation d'un terrain se fait dans l'application Pad'elbosque, sur iPhone et sur Android. Télécharger l'application.
+
+Le club propose aussi des tournois et des ligues, pour jouer contre d'autres joueurs du club.
+
+**H2 :** Quand le club est-il ouvert ?
+
+En hiver, de 9h à 21h. En été, de 8h à 22h30. Le club est ouvert 7 jours sur 7.
+
+Ouvert 7 jours sur 7.
+
+[À compléter : À quelles dates passez-vous aux horaires d'été et d'hiver ? Proposition : dernier dimanche de mars / dernier dimanche d'octobre, à valider avec William.]
+
+**H2 :** Jouez à 7 € la partie
+
+La carte de 10 parties à 70 €. 100 cartes, pas une de plus.
+
+**Bouton :** Je prends ma carte
+
+Achat dans l'application Pad'elbosque, sur iPhone et Android.
+
+**Bouton :** Nous écrire sur WhatsApp
+
+**H2 :** Questions fréquentes
+
+**Question :** Comment réserver un cours de padel ?
+Réponse : Par téléphone, auprès de Flo Sanchez, le professeur de padel du club : 06 25 98 34 93. Vous fixez avec lui le jour et l'heure du cours.
+
+**Question :** Je n'ai jamais joué. Puis-je prendre un cours ?
+Réponse : Oui. Le club accueille les débutants, et les bases du padel s'apprennent vite. Dites à Flo Sanchez que vous débutez quand vous l'appelez.
+
+**Question :** Faut-il avoir sa raquette ?
+Réponse : Non. Le club loue des raquettes sur place et vend des balles. Venez en tenue de sport, avec des chaussures de sport.
+
+**Question :** Peut-on prendre un cours le soir ?
+Réponse : Les terrains sont éclairés. Le club ferme à 21h en hiver et à 22h30 en été. L'heure du cours se fixe avec Flo Sanchez.
+
+**Question :** Combien coûte un cours de padel ?
+Réponse : Formules et prix : [À compléter : Quelles formules de cours avec Flo (individuel, collectif, durée, adultes, enfants) et à quels prix ?]
+
+**H2 :** À découvrir aussi
+
+- Accueil : Le padel en pleine nature
+- Padel entreprise et team building
+- Stages de padel enfants
+- Tournois et ligues de padel
+- Padel près de Mèze, Pézenas et Sète
 
 ## /padel-entreprise-team-building
 
@@ -303,6 +409,7 @@ Réponse : [À compléter : Quel tarif pour une privatisation ou un événement 
 **H2 :** À découvrir aussi
 
 - Accueil : Le padel en pleine nature
+- Cours de padel
 - Stages de padel enfants
 - Tournois et ligues de padel
 - Padel près de Mèze, Pézenas et Sète
@@ -411,6 +518,7 @@ Réponse : Une tenue de sport, des chaussures de sport et une gourde. Le club lo
 **H2 :** À découvrir aussi
 
 - Accueil : Le padel en pleine nature
+- Cours de padel
 - Padel entreprise et team building
 - Tournois et ligues de padel
 - Padel près de Mèze, Pézenas et Sète
@@ -503,6 +611,7 @@ Réponse : Sur les 4 terrains extérieurs, panoramiques et éclairés du club, �
 **H2 :** À découvrir aussi
 
 - Accueil : Le padel en pleine nature
+- Cours de padel
 - Padel entreprise et team building
 - Stages de padel enfants
 - Padel près de Mèze, Pézenas et Sète
@@ -565,7 +674,7 @@ Pour une question, écrivez-nous sur WhatsApp ou appelez le 06 14 97 97 49.
 
 **H2 :** Les autres activités du club
 
-Au-delà des parties entre amis, le club propose des stages de padel pour enfants, des tournois et des ligues et une offre pour les entreprises.
+Au-delà des parties entre amis, le club propose des cours avec Flo Sanchez, son professeur de padel, des stages de padel pour enfants, des tournois et des ligues et une offre pour les entreprises.
 
 **H2 :** Adresse et temps de trajet
 
@@ -620,6 +729,7 @@ Réponse : Par l'entrée nord de la base départementale, à Montagnac.
 **H2 :** À découvrir aussi
 
 - Accueil : Le padel en pleine nature
+- Cours de padel
 - Padel entreprise et team building
 - Stages de padel enfants
 - Tournois et ligues de padel

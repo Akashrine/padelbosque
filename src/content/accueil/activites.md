@@ -2,6 +2,14 @@
 titre: "Activités"
 ---
 
+### Cours de padel
+
+Le club a son {{coachRole}} : {{coach}}, classé {{coachClassement}}. Débutant ou joueur confirmé, vous progressez avec lui, sur les terrains du club.
+
+Pour prendre un cours, appelez {{coach}} au {{coachTelephone}}. [Réserver un cours de padel](/cours-padel).
+
+Formules et prix : {{coursFormules}}
+
 ### Stages enfants
 
 Des stages de padel pendant les vacances scolaires. [Voir les stages enfants](/stages-padel-enfants).

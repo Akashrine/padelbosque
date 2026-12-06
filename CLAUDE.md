@@ -54,7 +54,8 @@ Budget serré (500 € pour landing, fiche Google et 3 à 4 pages SEO). Pas de s
 | Sur place | Vestiaires, douches, bar, restauration, espace détente |
 | Matériel | Location de raquettes, vente de balles, boutique (matériel, textile) |
 | Accessibilité | Accès PMR |
-| Activités | Stages enfants, tournois, ligues internes, soirées, offre entreprise, anniversaires et privatisations |
+| Professeur | Flo Sanchez, professeur de padel du club, classé 561e joueur français. Cours à réserver auprès de lui : 06 25 98 34 93 (`coach` dans `src/config.ts`) |
+| Activités | Cours de padel, stages enfants, tournois, ligues internes, soirées, offre entreprise, anniversaires et privatisations |
 | Publics | Joueurs de padel, entreprises, enfants et familles, débutants, touristes l'été |
 | Ce qui le distingue | Le cadre : terrains en pleine nature, au cœur de la base départementale |
 | Ton | Sportif |
@@ -94,6 +95,7 @@ Une page par intention réelle, chacune avec du contenu propre, jamais de pages 
 | `/padel-entreprise-team-building` | padel entreprise Hérault, team building padel | Format, déroulé, privatisation, bar et restauration sur place, contact |
 | `/stages-padel-enfants` | stage padel enfant, padel enfant Pézenas | Stages vacances scolaires, âges, déroulé. Infos détaillées à venir |
 | `/tournois-ligues-padel` | tournoi padel Hérault, ligue padel | Tournois, ligues internes, soirées |
+| `/cours-padel` | cours de padel Montagnac, cours padel Mèze, prof de padel Hérault | Portrait de Flo Sanchez, réservation d'un cours par téléphone auprès de lui. Formules et prix à venir |
 | `/padel-pezenas-meze-sete` | padel Pézenas, padel Mèze, padel près de Sète | Page accès : trajet et temps depuis chaque ville, parking, pourquoi venir jouer ici |
 
 ### 3. Mentions légales (`/mentions-legales`)
@@ -129,7 +131,8 @@ Gabarit avec champs à compléter (raison sociale, SIRET, hébergeur).
 - [ ] Adresse postale exacte ou coordonnées GPS de l'entrée nord
 - [ ] Validité de la carte de 10 parties et confirmation du calcul par William
 - [ ] Logo en vectoriel et couleurs de marque
-- [ ] Coach, cours, abonnements ou carnets : formules et prix
+- [ ] Cours avec Flo Sanchez : formules et prix
+- [ ] Abonnements ou carnets autres que la carte de 10 parties : formules et prix
 - [ ] Date exacte d'inauguration
 - [ ] Date de pose de l'enseigne (nécessaire pour la vérification Google)
 - [ ] Photos du chantier et rendus 3D (William les a), photo de William

@@ -5,6 +5,7 @@ import {
   application,
   carte,
   club,
+  coach,
   economieCarte,
   entreprise,
   estTodo,
@@ -58,6 +59,10 @@ export const variables: Record<string, string> = {
   repere: acces.repere,
   proximite: acces.proximite,
   tempsProche: acces.tempsProche,
+  coach: coach.nom,
+  coachRole: coach.role,
+  coachClassement: coach.classement,
+  coachTelephone: coach.telephone.affichage,
 
   // Infos encore manquantes : elles s'affichent comme TODO visibles tant qu'elles valent "TODO: ...".
   adressePostale: club.adresse.adressePostaleExacte,
@@ -66,7 +71,7 @@ export const variables: Record<string, string> = {
   bascule: estTodo(club.bascule)
     ? club.bascule
     : `Horaires d'été à partir du ${regleTexte(club.bascule.debutEte)}, horaires d'hiver à partir du ${regleTexte(club.bascule.debutHiver)}.`,
-  cours: club.cours,
+  coursFormules: coach.formules,
   formules: club.formules,
   itineraire: acces.itineraire,
   entrepriseFormats: entreprise.formats,

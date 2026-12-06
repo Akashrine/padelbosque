@@ -44,7 +44,9 @@ Société : Kbis reçu, questions closes. Raison sociale, forme juridique, RCS, 
 - [ ] Date de pose de l'enseigne (nécessaire pour la vérification de la fiche Google).
 - [ ] Date exacte d'ouverture (`club.ouverture.date`, format AAAA-MM-JJ). Premier jour des horaires publiés dans le JSON-LD.
 - [ ] Date de l'inauguration : l'ancienne date (mi-novembre) tombe avant l'ouverture.
-- [ ] Cours avec un coach : oui ou non ? Si oui, qui, quelles formules, quels prix.
+- [ ] Cours avec Flo Sanchez, le professeur du club : quelles formules (individuel, collectif, durée, adultes, enfants) et quels prix ? (`coach.formules`)
+- [ ] Photo d'origine de Flo, en bonne définition, avec son accord. Le portrait de `/cours-padel` est recadré dans l'affiche du club (190 px) : provisoire.
+- [ ] Flo prend-il les demandes de cours sur WhatsApp à son numéro ? Si oui, ajouter un bouton WhatsApp sur `/cours-padel`.
 - [ ] D'autres abonnements ou carnets que la carte de 10 parties : oui ou non ? Si oui, lesquels et à quel prix.
 - [ ] Logo en vectoriel et couleurs de marque (nécessaires pour le design).
 - [ ] Photos du chantier, rendus 3D, photo de William.

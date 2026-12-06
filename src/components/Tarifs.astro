@@ -1,5 +1,5 @@
 ---
-import { club, euros, prixTerrain } from '../config';
+import { club, coach, euros, prixTerrain } from '../config';
 import Info from './Info.astro';
 
 const t = club.tarif;
@@ -24,7 +24,14 @@ const t = club.tarif;
     </div>
     <div>
       <dt>Cours</dt>
-      <dd><Info valeur={club.cours} /></dd>
+      <dd>
+        Avec {coach.nom}, {coach.role} du club. Réservation au{' '}
+        <a href={`tel:${coach.telephone.international}`}>{coach.telephone.affichage}</a>.
+      </dd>
+    </div>
+    <div>
+      <dt>Prix des cours</dt>
+      <dd><Info valeur={coach.formules} /></dd>
     </div>
     <div>
       <dt>Abonnements et carnets</dt>
@@ -59,6 +66,11 @@ const t = club.tarif;
   dd {
     margin: 0;
     font-weight: 600;
+  }
+
+  dd a {
+    color: inherit;
+    white-space: nowrap;
   }
 
   dl > .ticket-prix {

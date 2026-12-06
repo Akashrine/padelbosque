@@ -36,7 +36,7 @@ Trois arguments, et seulement ceux-là :
 - **Un prix unique à toute heure.** 8 € par joueur pour 90 minutes, soit 32 € le terrain, sans heures pleines ni heures creuses.
 - **Tout sur place.** Vestiaires, douches, bar, restauration, espace détente, boutique, location de raquettes, parking gratuit de 2 000 places. On peut venir pour la journée.
 
-Le club ne revendique rien d'autre tant que William ne l'a pas confirmé (pas de coach, pas de « meilleur club », pas de niveau de terrain non vérifié).
+Le club ne revendique rien d'autre tant que William ne l'a pas confirmé (pas de « meilleur club », pas de niveau de terrain non vérifié).
 
 ## Operating Context
 
@@ -56,7 +56,7 @@ Le club ne revendique rien d'autre tant que William ne l'a pas confirmé (pas de
 - SEO : un title et une meta description uniques par page, JSON-LD `SportsActivityLocation`, images WebP ou AVIF aux dimensions déclarées, Lighthouse mobile visé 95 ou plus.
 - Le nom du club garde son apostrophe droite partout : Pad'el Bosque.
 
-Faits encore ouverts (voir `TODO.md`) : date exacte d'ouverture et d'inauguration, coordonnées GPS de l'entrée nord, logiciel de réservation, cours et coach, abonnements, formats entreprise et stages, identifiant Instagram, validité de la carte et validation de ses conditions.
+Faits encore ouverts (voir `TODO.md`) : date exacte d'ouverture et d'inauguration, coordonnées GPS de l'entrée nord, logiciel de réservation, formules et prix des cours, abonnements, formats entreprise et stages, identifiant Instagram, validité de la carte et validation de ses conditions.
 
 ## Brand Commitments
 

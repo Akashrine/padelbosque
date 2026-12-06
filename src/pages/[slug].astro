@@ -9,6 +9,7 @@ import Tarifs from '../components/Tarifs.astro';
 import Horaires from '../components/Horaires.astro';
 import Equipements from '../components/Equipements.astro';
 import Faq from '../components/Faq.astro';
+import Coach from '../components/Coach.astro';
 import { club } from '../config';
 import { remplir } from '../lib/gabarit';
 import { filAriane } from '../lib/jsonld';
@@ -55,6 +56,7 @@ const description = remplir(d.description);
 
   <article class="bloc">
     <h1>{h1}</h1>
+    {d.blocs.includes('coach') && <Coach />}
     <Content />
 
     {d.blocs.includes('tarifs') && <Tarifs />}

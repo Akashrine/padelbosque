@@ -179,6 +179,7 @@ export const club = {
   ],
 
   activites: [
+    { titre: 'Cours de padel', lien: null },
     { titre: 'Stages enfants', lien: '/stages-padel-enfants' },
     { titre: 'Tournois et ligues internes', lien: '/tournois-ligues-padel' },
     { titre: 'Soirées', lien: '/tournois-ligues-padel' },
@@ -186,12 +187,24 @@ export const club = {
     { titre: 'Anniversaires et privatisations', lien: null },
   ] as { titre: string; lien: string | null }[],
 
-  cours: 'TODO: Proposerez-vous des cours avec un coach ? Si oui, qui, quelles formules et quels prix ?' as
-    | string
-    | Todo,
-
   formules:
     'TODO: Proposerez-vous d\'autres abonnements ou carnets que la carte de 10 parties ? Si oui, lesquels et à quel prix ?' as
+      | string
+      | Todo,
+};
+
+/** Professeur de padel du club (annoncé par le club, décembre 2026). Les cours se réservent auprès de lui. */
+export const coach = {
+  nom: 'Flo Sanchez',
+  role: 'professeur de padel',
+  /** Classement français annoncé par le club. Il change au fil de la saison : à tenir à jour. */
+  classement: '561e joueur français',
+  telephone: {
+    affichage: '06 25 98 34 93',
+    international: '+33625983493',
+  },
+  formules:
+    'TODO: Quelles formules de cours avec Flo (individuel, collectif, durée, adultes, enfants) et à quels prix ?' as
       | string
       | Todo,
 };
@@ -323,6 +336,7 @@ export const legal = {
 
 export const provisoire = {
   imagePartage: 'Image de partage provisoire, texte seul, en attendant le logo et les photos.',
+  photoCoach: "Portrait recadré dans l'affiche d'annonce du club (190 px de côté). À remplacer par la photo d'origine.",
 };
 
 /** Prix d'un terrain pour un créneau : prix par joueur x joueurs par terrain. */
