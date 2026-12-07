@@ -69,7 +69,7 @@ Faits encore ouverts (voir `TODO.md`) : date exacte d'ouverture et d'inauguratio
 ## Evidence on Hand
 
 - Faits du club confirmés par le questionnaire de William (CLAUDE.md, `src/config.ts`).
-- Aucune photo du club, aucun rendu 3D, aucune photo de William dans le dépôt pour l'instant. William a des photos du chantier et des rendus 3D ; un shooting est prévu, date inconnue.
+- Une photo des terrains terminés sur l'accueil (`src/assets/club/terrains.jpg`, fournie par le club en décembre 2026). Aucun rendu 3D, aucune photo de William dans le dépôt pour l'instant. William a des photos du chantier et des rendus 3D ; un shooting est prévu, date inconnue.
 - Images de partage et favicon provisoires (`public/og-default.png`, texte seul ; `public/favicon.svg`).
 - Aucun avis, aucun témoignage, aucun chiffre de fréquentation. Ne jamais en inventer. Une image de banque doit être signalée comme provisoire et jamais présentée comme le club.
 

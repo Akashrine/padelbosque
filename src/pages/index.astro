@@ -15,7 +15,7 @@ import Faq from '../components/Faq.astro';
 import { application, club } from '../config';
 import { remplir } from '../lib/gabarit';
 import { siteWeb, sportsActivityLocation } from '../lib/jsonld';
-import photoChantier from '../assets/chantier/chantier-9.jpg';
+import photoTerrains from '../assets/club/terrains.jpg';
 
 const section = async (id: string) => {
   const entree = await getEntry('accueil', id);
@@ -72,8 +72,8 @@ const promesse = reste.join(', ');
       </div>
       <figure class="club-photo">
         <Image
-          src={photoChantier}
-          alt={`Les structures des terrains de ${club.nom} en cours de montage, entourées de pins`}
+          src={photoTerrains}
+          alt={`Les terrains de padel rouges de ${club.nom}, vitrés, entre les palmiers et les pins`}
           width={1200}
           height={900}
           widths={[480, 800, 1200]}
@@ -81,7 +81,7 @@ const promesse = reste.join(', ');
           format="webp"
           loading="lazy"
         />
-        <figcaption>Le chantier en cours, avant l'ouverture. Photos du club à venir.</figcaption>
+        <figcaption>Les terrains du club, au milieu des pins.</figcaption>
       </figure>
       <div class="club-equipements"><Equipements /></div>
     </div>
