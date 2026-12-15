@@ -112,6 +112,17 @@ Achat dans l'application Pad'elbosque, sur iPhone et Android.
 
 Bosque veut dire forêt : chez Pad'el Bosque, vous jouez au padel au cœur de la base départementale de Bessilles.
 
+**Lien :** 
+
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
 **H2 :** Tarifs et horaires
 
 Un seul prix, quelle que soit l'heure, et des horaires qui suivent les saisons.

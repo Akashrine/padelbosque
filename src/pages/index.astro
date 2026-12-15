@@ -1,12 +1,13 @@
 ---
 import { getEntry, render } from 'astro:content';
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CtaCarte from '../components/CtaCarte.astro';
 import CtaWhatsApp from '../components/CtaWhatsApp.astro';
 import CarteParties from '../components/CarteParties.astro';
 import OffreCarte from '../components/OffreCarte.astro';
 import Equipements from '../components/Equipements.astro';
+import Galerie from '../components/Galerie.astro';
 import Tarifs from '../components/Tarifs.astro';
 import Horaires from '../components/Horaires.astro';
 import Activites from '../components/Activites.astro';
@@ -22,6 +23,9 @@ const section = async (id: string) => {
   if (!entree) throw new Error(`Texte d'accueil manquant : src/content/accueil/${id}.md`);
   return { data: entree.data, titre: remplir(entree.data.titre), Contenu: (await render(entree)).Content };
 };
+
+const grandeTerrains = await getImage({ src: photoTerrains, width: 1600, format: 'webp' });
+const legendeTerrains = 'Les terrains du club, au milieu des pins.';
 
 const hero = await section('hero');
 const offre = await section('carte');
@@ -71,18 +75,27 @@ const promesse = reste.join(', ');
         <div class="club-cadre"><leClub.Contenu /></div>
       </div>
       <figure class="club-photo">
-        <Image
-          src={photoTerrains}
-          alt={`Les terrains de padel rouges de ${club.nom}, vitrés, entre les palmiers et les pins`}
-          width={1200}
-          height={900}
-          widths={[480, 800, 1200]}
-          sizes="(min-width: 64rem) 36rem, 100vw"
-          format="webp"
-          loading="lazy"
-        />
-        <figcaption>Les terrains du club, au milieu des pins.</figcaption>
+        <a
+          href={grandeTerrains.src}
+          data-galerie
+          data-legende={legendeTerrains}
+          data-largeur={grandeTerrains.attributes.width}
+          data-hauteur={grandeTerrains.attributes.height}
+        >
+          <Image
+            src={photoTerrains}
+            alt={`Les terrains de padel rouges de ${club.nom}, vitrés, entre les palmiers et les pins`}
+            width={1200}
+            height={900}
+            widths={[480, 800, 1200]}
+            sizes="(min-width: 64rem) 36rem, 100vw"
+            format="webp"
+            loading="lazy"
+          />
+        </a>
+        <figcaption>{legendeTerrains}</figcaption>
       </figure>
+      <div class="club-galerie"><Galerie /></div>
       <div class="club-equipements"><Equipements /></div>
     </div>
   </section>
@@ -273,6 +286,11 @@ const promesse = reste.join(', ');
     border-radius: var(--rayon-carte);
   }
 
+  .club-photo a {
+    display: block;
+    cursor: zoom-in;
+  }
+
   .club-photo figcaption {
     margin-top: 0.75rem;
     font-size: 0.85rem;
@@ -286,6 +304,7 @@ const promesse = reste.join(', ');
       row-gap: 3.5rem;
     }
 
+    .club-galerie,
     .club-equipements {
       grid-column: 1 / -1;
     }

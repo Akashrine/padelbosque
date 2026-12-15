@@ -1,0 +1,310 @@
+---
+/**
+ * Galerie de photos du club : vignettes, puis visionneuse plein écran au clic.
+ * La visionneuse s'ouvre aussi depuis tout lien [data-galerie] de la page (photo principale de l'accueil).
+ * Sans JavaScript, chaque vignette reste un lien vers la photo en grand.
+ */
+import { getImage } from 'astro:assets';
+import fauteuils from '../assets/club/fauteuils.jpg';
+import palmier from '../assets/club/palmier.jpg';
+import filet from '../assets/club/filet.jpg';
+import balle from '../assets/club/balle.jpg';
+import table from '../assets/club/table.jpg';
+import vitre from '../assets/club/vitre.jpg';
+import banc from '../assets/club/banc.jpg';
+import terrasse from '../assets/club/terrasse.jpg';
+
+const photos = [
+  { src: fauteuils, alt: 'Deux fauteuils noirs tournés vers un terrain de padel vitré, au gazon rouge', legende: 'Deux fauteuils face à un terrain.' },
+  { src: palmier, alt: 'Un terrain de padel derrière sa vitre, avec un palmier au premier plan et des pins au fond', legende: 'Un terrain vu depuis l\'allée, sous un palmier.' },
+  { src: filet, alt: 'Un terrain de padel vu dans l\'axe du filet, sous un ciel bleu', legende: 'Dans l\'axe du filet.' },
+  { src: balle, alt: 'Une balle jaune posée sur le gazon rouge d\'un terrain de padel', legende: 'Une balle sur le gazon rouge.' },
+  { src: table, alt: 'Une table et deux chaises en métal sur le gravier, au bord d\'un terrain de padel', legende: 'Une table au bord d\'un terrain.' },
+  { src: vitre, alt: 'Le gazon rouge d\'un terrain de padel vu à travers la vitre, avec des pins au fond', legende: 'Le terrain vu à travers la vitre.' },
+  { src: banc, alt: 'Un banc en bois au bord d\'un terrain, avec deux raquettes de padel posées dessus', legende: 'Un banc et des raquettes, entre deux parties.' },
+  { src: terrasse, alt: 'Une table et des fauteuils sous un parasol, devant la vitre d\'un terrain de padel', legende: 'La terrasse, au bord d\'un terrain.' },
+];
+
+const vignettes = await Promise.all(
+  photos.map(async (p) => ({
+    ...p,
+    petite: await getImage({ src: p.src, width: 480, height: 600, fit: 'cover', format: 'webp' }),
+    grande: await getImage({ src: p.src, width: Math.min(p.src.width, 1600), format: 'webp' }),
+  })),
+);
+---
+
+<ul class="galerie" aria-label="Photos du club">
+  {
+    vignettes.map((v) => (
+      <li>
+        <a
+          href={v.grande.src}
+          data-galerie
+          data-legende={v.legende}
+          data-largeur={v.grande.attributes.width}
+          data-hauteur={v.grande.attributes.height}
+        >
+          <img src={v.petite.src} alt={v.alt} width="480" height="600" loading="lazy" decoding="async" />
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<dialog class="visionneuse" aria-label="Photos du club">
+  <figure>
+    <img alt="" />
+    <figcaption></figcaption>
+  </figure>
+  <button type="button" class="v-fermer" aria-label="Fermer">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+  </button>
+  <button type="button" class="v-precedente" aria-label="Photo précédente">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+  </button>
+  <button type="button" class="v-suivante" aria-label="Photo suivante">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+  </button>
+</dialog>
+
+<script>
+  const liens = [...document.querySelectorAll<HTMLAnchorElement>('a[data-galerie]')];
+  const boite = document.querySelector<HTMLDialogElement>('.visionneuse');
+  const image = boite?.querySelector('img');
+  const legende = boite?.querySelector('figcaption');
+
+  if (boite && image && legende && typeof boite.showModal === 'function') {
+    let courante = 0;
+    const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const montrer = (n: number) => {
+      courante = (n + liens.length) % liens.length;
+      const lien = liens[courante];
+      image.width = Number(lien.dataset.largeur);
+      image.height = Number(lien.dataset.hauteur);
+      image.alt = lien.querySelector('img')?.alt ?? '';
+      image.src = lien.href;
+      legende.textContent = `${lien.dataset.legende} ${courante + 1} / ${liens.length}`;
+    };
+
+    /** La photo part de la vignette et grandit jusqu'à sa place, comme sur Medium. */
+    const agrandir = (depuis: Element) => {
+      if (calme) return;
+      const a = depuis.getBoundingClientRect();
+      const b = image.getBoundingClientRect();
+      if (!b.width || !b.height) return;
+      const echelle = Math.max(a.width / b.width, a.height / b.height);
+      const dx = a.left + a.width / 2 - (b.left + b.width / 2);
+      const dy = a.top + a.height / 2 - (b.top + b.height / 2);
+      image.animate(
+        [{ transform: `translate(${dx}px, ${dy}px) scale(${echelle})` }, { transform: 'none' }],
+        { duration: 320, easing: 'cubic-bezier(0.2, 0, 0.2, 1)' },
+      );
+    };
+
+    liens.forEach((lien, n) =>
+      lien.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        montrer(n);
+        boite.showModal();
+        agrandir(lien.querySelector('img') ?? lien);
+      }),
+    );
+
+    boite.querySelector('.v-fermer')?.addEventListener('click', () => boite.close());
+    boite.querySelector('.v-precedente')?.addEventListener('click', () => montrer(courante - 1));
+    boite.querySelector('.v-suivante')?.addEventListener('click', () => montrer(courante + 1));
+
+    // Un clic à côté de la photo ferme la visionneuse.
+    boite.addEventListener('click', (e) => {
+      if (!(e.target as Element).closest('img, button')) boite.close();
+    });
+
+    boite.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') montrer(courante - 1);
+      if (e.key === 'ArrowRight') montrer(courante + 1);
+    });
+
+    // Balayage au doigt.
+    let depart = 0;
+    boite.addEventListener('touchstart', (e) => (depart = e.changedTouches[0].clientX), { passive: true });
+    boite.addEventListener(
+      'touchend',
+      (e) => {
+        const ecart = e.changedTouches[0].clientX - depart;
+        if (Math.abs(ecart) > 50) montrer(courante + (ecart < 0 ? 1 : -1));
+      },
+      { passive: true },
+    );
+
+    // Au retour, la page est là où on l'a laissée, le focus sur la vignette ouverte.
+    boite.addEventListener('close', () => liens[courante]?.focus({ preventScroll: true }));
+  }
+</script>
+
+<style>
+  /* Sur mobile : une bande qui défile au doigt. */
+  .galerie {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 44%;
+    gap: 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .galerie li {
+    scroll-snap-align: start;
+  }
+
+  .galerie a {
+    display: block;
+    overflow: hidden;
+    border-radius: var(--rayon);
+    cursor: zoom-in;
+  }
+
+  .galerie img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    transition: transform 0.4s var(--sortie);
+  }
+
+  .galerie a:hover img {
+    transform: scale(1.04);
+  }
+
+  @media (min-width: 40rem) {
+    .galerie {
+      grid-auto-flow: row;
+      grid-template-columns: repeat(4, 1fr);
+      overflow: visible;
+      gap: 1rem;
+    }
+  }
+
+  .visionneuse {
+    width: 100vw;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: rgb(20 26 17 / 0.97);
+    color: var(--craie);
+    overflow: hidden;
+  }
+
+  .visionneuse::backdrop {
+    background: transparent;
+  }
+
+  .visionneuse[open] {
+    display: grid;
+    place-items: center;
+    animation: v-apparition 0.25s ease-out;
+  }
+
+  @keyframes v-apparition {
+    from {
+      background-color: rgb(20 26 17 / 0);
+    }
+  }
+
+  .visionneuse figure {
+    margin: 0;
+    display: grid;
+    justify-items: center;
+    gap: 0.75rem;
+    padding: 3.5rem 1rem 1rem;
+    cursor: zoom-out;
+  }
+
+  .visionneuse img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100dvh - 8rem);
+    border-radius: var(--rayon);
+    cursor: default;
+  }
+
+  .visionneuse figcaption {
+    font-size: 0.9rem;
+    color: var(--mousse);
+    text-align: center;
+  }
+
+  .visionneuse button {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgb(238 241 232 / 0.12);
+    color: var(--craie);
+    cursor: pointer;
+  }
+
+  .visionneuse button:hover {
+    background: var(--orange);
+    color: var(--foret);
+  }
+
+  .visionneuse svg {
+    width: 1.4rem;
+    height: 1.4rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .v-fermer {
+    top: 0.75rem;
+    right: 0.75rem;
+  }
+
+  .v-precedente,
+  .v-suivante {
+    top: 50%;
+    translate: 0 -50%;
+  }
+
+  .v-precedente {
+    left: 0.75rem;
+  }
+
+  .v-suivante {
+    right: 0.75rem;
+  }
+
+  :global(html:has(.visionneuse[open])) {
+    overflow: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .visionneuse[open] {
+      animation: none;
+    }
+
+    .galerie img {
+      transition: none;
+    }
+  }
+</style>
