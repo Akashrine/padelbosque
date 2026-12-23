@@ -40,7 +40,9 @@ Instagram : [À compléter : Quel est l'identifiant Instagram exact du club ?]
 - Application Pad'elbosque
 - Mentions légales
 
-© 2026 Pad'el Bosque, Site réalisé par Julien Brionne
+© 2026 Pad'el Bosque
+
+Site réalisé par
 
 ## /
 
@@ -789,7 +791,7 @@ Avec l'application Pad'elbosque, vous réservez votre terrain et vous prenez vot
 
 **H2 :** Réalisation du site
 
-Site conçu et développé par Julien Brionne.
+Site conçu et développé par ThauPilote.
 
 **H2 :** Propriété intellectuelle
 

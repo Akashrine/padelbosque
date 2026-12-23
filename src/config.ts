@@ -325,8 +325,8 @@ export const legal = {
   directeurPublication: 'Fanny Ramos, gérante' as string | Todo,
   tva: 'FR10999918162' as string | Todo,
   realisation: {
-    nom: 'Julien Brionne',
-    url: 'https://www.julien-brionne.fr',
+    nom: 'ThauPilote',
+    url: 'https://thaupilote.fr',
   },
   hebergeur: {
     nom: 'Vercel Inc.' as string | Todo,

@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { application, club, estTodo, legal } from '../config';
 import Info from './Info.astro';
 import Embleme from './Embleme.astro';
+import LogoThauPilote from './LogoThauPilote.astro';
 
 const pagesSeo = (await getCollection('pages', (p) => p.data.type === 'seo')).sort(
   (a, b) => a.data.ordre - b.data.ordre,
@@ -37,11 +38,16 @@ const annee = new Date().getFullYear();
     </ul>
   </nav>
 
+  <div>
   <p>
-    <small>
-      © {annee} {club.nom}<br />
-      Site réalisé par <a href={legal.realisation.url} rel="noopener">{legal.realisation.nom}</a>
-    </small>
+    <small>© {annee} {club.nom}</small>
   </p>
+  <p class="pied-realisation">
+    <small>Site réalisé par</small>
+    <a href={legal.realisation.url} rel="noopener" aria-label={legal.realisation.nom}>
+      <LogoThauPilote />
+    </a>
+  </p>
+  </div>
   </div>
 </footer>
